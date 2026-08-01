@@ -1,7 +1,7 @@
 # GetSong OBS Plugin MACOS
-This OBS plugin allows you to set a text box to the
-current song or artist your'e listening to
-using the nowplaying-cli!
+This OBS plugin allows you to set a text box to the current song or artist you're listening to using the nowplaying-cli!
+
+This means that it'll work with almost any app!
 
 ### Dependencies
 ```
